@@ -45,31 +45,43 @@ if (isset($_GET['id'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Saran</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .bg-gold {
+            background-color: #cc9966;
+        }
+        .text-gold {
+            color: #cc9966;
+        }
+        .border-gold {
+            border-color: #cc9966;
+        }
+    </style>
 </head>
-<body class="bg-gray-100 text-gray-800 font-sans">
+<body class="bg-black text-white font-sans">
     <div class="container mx-auto mt-10">
-        <div class="bg-white shadow-md rounded-lg p-6">
-            <h1 class="text-2xl font-bold mb-6">Edit Saran</h1>
+        <div class="bg-black shadow-lg rounded-lg p-6 max-w-lg mx-auto border border-gold">
+            <h1 class="text-3xl font-bold text-gold mb-6 text-center">Edit Saran</h1>
             <?php if (isset($error)): ?>
-                <p class="text-red-500"><?php echo $error; ?></p>
+                <p class="text-red-400 mb-4"><?php echo $error; ?></p>
             <?php endif; ?>
             <form method="POST">
                 <div class="mb-4">
-                    <label for="name" class="block text-gray-700 font-medium">Nama</label>
-                    <input type="text" name="name" id="name" value="<?php echo $suggestion['name']; ?>" class="w-full border border-gray-300 rounded-lg p-2">
+                    <label for="name" class="block text-gold font-semibold mb-2 text-sm">Nama</label>
+                    <input type="text" name="name" id="name" class="w-full p-2 bg-black border border-gold rounded-lg text-white text-sm" value="<?php echo htmlspecialchars($suggestion['name']); ?>">
                 </div>
                 <div class="mb-4">
-                    <label for="email" class="block text-gray-700 font-medium">Email</label>
-                    <input type="email" name="email" id="email" value="<?php echo $suggestion['email']; ?>" class="w-full border border-gray-300 rounded-lg p-2">
+                    <label for="email" class="block text-gold font-semibold mb-2 text-sm">Email</label>
+                    <input type="email" name="email" id="email" class="w-full p-2 bg-black border border-gold rounded-lg text-white text-sm" value="<?php echo htmlspecialchars($suggestion['email']); ?>">
                 </div>
                 <div class="mb-4">
-                    <label for="message" class="block text-gray-700 font-medium">Saran</label>
-                    <textarea name="message" id="message" class="w-full border border-gray-300 rounded-lg p-2"><?php echo $suggestion['message']; ?></textarea>
+                    <label for="message" class="block text-gold font-semibold mb-2 text-sm">Saran</label>
+                    <textarea name="message" id="message" class="w-full p-2 bg-black border border-gold rounded-lg text-white text-sm"><?php echo htmlspecialchars($suggestion['message']); ?></textarea>
                 </div>
-                <div class="flex justify-between">
-                    <a href="saran.php" class="text-gray-700 hover:text-gray-900 underline">Kembali</a>
-                    <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Simpan</button>
+                <div class="flex justify-between mt-6">
+                    <a href="saran.php" class="bg-black border border-gold text-gold font-semibold py-2 px-4 rounded-lg transition duration-200 ease-in-out text-sm hover:bg-gold hover:text-white">Kembali</a>
+                    <button type="submit" class="bg-gold text-black font-semibold py-2 px-4 rounded-lg transition duration-200 ease-in-out text-sm hover:bg-black hover:text-white border border-gold">Simpan</button>
                 </div>
             </form>
         </div>

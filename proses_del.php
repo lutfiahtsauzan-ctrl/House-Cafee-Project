@@ -58,42 +58,110 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Konfirmasi Hapus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 20px;
-            background-color: #f4f4f4;
+    body {
+        font-family: 'Poppins', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #000000;
+        color: #cc9966;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        background: #000000;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(204, 153, 102, 0.3);
+        text-align: center;
+        max-width: 400px;
+        width: 90%;
+        animation: fadeIn 0.5s ease;
+        border: 2px solid #cc9966;
+    }
+
+    .container h1 {
+        margin: 0 0 20px;
+        font-size: 1.8rem;
+        color: #cc9966;
+    }
+
+    .container p {
+        margin: 10px 0 20px;
+        font-size: 1rem;
+        color: #ffffff;
+    }
+
+    table {
+        width: 100%;
+        margin-bottom: 20px;
+        border-collapse: collapse;
+    }
+
+    table th, table td {
+        text-align: left;
+        padding: 8px;
+        font-size: 0.9rem;
+        color: #ffffff;
+    }
+
+    table th {
+        font-weight: 600;
+        color: #cc9966;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 12px 25px;
+        margin: 10px 5px 0;
+        border: none;
+        border-radius: 25px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background 0.3s, transform 0.2s;
+    }
+
+    .btn-danger {
+        background: #cc9966;
+        color: #000000;
+    }
+
+    .btn-secondary {
+        background: #333333;
+        color: #cc9966;
+        border: 1px solid #cc9966;
+    }
+
+    .btn:hover {
+        transform: translateY(-3px);
+    }
+
+    .btn-danger:hover {
+        background: #b3865c;
+    }
+
+    .btn-secondary:hover {
+        background: #4d4d4d;
+        color: #ffffff;
+    }
+
+    /* Animasi untuk fade-in efek */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: scale(0.9);
         }
-        .container {
-            background: #fff;
-            padding: 20px;
-            border-radius: 5px;
-            max-width: 500px;
-            margin: 50px auto;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        to {
+            opacity: 1;
+            transform: scale(1);
         }
-        .container h1 {
-            margin-top: 0;
-        }
-        .btn {
-            display: inline-block;
-            padding: 10px 20px;
-            margin-top: 10px;
-            border: none;
-            border-radius: 5px;
-            text-decoration: none;
-            font-size: 14px;
-            cursor: pointer;
-        }
-        .btn-danger {
-            background: #e74c3c;
-            color: #fff;
-        }
-        .btn-secondary {
-            background: #95a5a6;
-            color: #fff;
-        }
+    }
     </style>
 </head>
 <body>
@@ -134,3 +202,4 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 </div>
 </body>
 </html>
+

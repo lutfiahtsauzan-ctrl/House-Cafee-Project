@@ -124,6 +124,15 @@ textarea::-ms-input-placeholder {
   /* Microsoft Edge */
   color: rgb(214, 212, 212);
 }
+input[type="date"] {
+  color: white;
+}
+
+/* Ubah warna ikon kalender */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* Membuat ikon menjadi putih */
+  cursor: pointer; /* Ubah kursor untuk ikon */
+}
 
 #tm-nav {
   z-index: 1000;

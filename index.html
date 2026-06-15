@@ -269,16 +269,16 @@
           Isi formulir di bawah ini untuk memesan tempat di Cafe House.
         </p>
         
-        <form id="reservasiForm" class="text-lg" action="reservasi.php" method="POST">
-          <input type="text" name="name" id="name"class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Nama" required />
-          <input type="email" name="email" id="email"class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Email" required />
-          <input type="text" name="phone" id="phone"class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Nomor Telepon" required />
-          <input type="date" name="date" id="date"class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" required />
-          <textarea rows="6" name="message" id="message"class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Pesan Tambahan..." required></textarea>
+        <form id="reservasiForm" class="text-lg" action="reservasi_process.php" method="POST">
+          <input type="text" name="name" id="name" class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Nama" required />
+          <input type="email" name="email" id="email" class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Email" required />
+          <input type="text" name="phone" id="phone" class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Nomor Telepon" required />
+          <input type="date" name="date" id="date" class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" required />
+          <textarea rows="6" name="message" id="message" class="input w-full bg-black border-b bg-opacity-0 text-white px-0 py-4 mb-4 tm-border-gold" placeholder="Pesan Tambahan..." required></textarea>
           <div class="text-right">
-            <button type="submit" class="text-white hover:text-yellow-500 transition">Kirim Reservasi</button>
+              <button type="submit" class="text-white hover:text-yellow-500 transition">Kirim Reservasi</button>
           </div>
-        </form>        
+      </form>         
         <!-- Placeholder for success message -->
         <div id="successMessage" class="hidden mt-6" style="color: white;">Reservasi Anda telah berhasil dikirim. Terima kasih!</div>
       </div>
@@ -294,7 +294,7 @@
       var formData = new FormData(this);
 
       // Mengirim data menggunakan AJAX
-      fetch('reservasi.php', {
+      fetch('reservasi_process.php', {
           method: 'POST',
           body: formData
       })
@@ -360,7 +360,7 @@
           <div
             class="flex-1 rounded-xl p-12 pb-14 m-5 bg-black bg-opacity-50 tm-item-container"
           >
-          <form id="saranForm" method="POST" action="contact.php" class="text-lg">
+          <form id="saranForm" method="POST" action="saran_process.php" class="text-lg">
               <input
                 type="text"
                 id="name"
@@ -408,7 +408,7 @@
               var formData = new FormData(this);
         
               // Mengirim data menggunakan AJAX
-              fetch('saran.php', {
+              fetch('saran_process.php', {
                   method: 'POST',
                   body: formData
               })

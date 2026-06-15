@@ -9,8 +9,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $username = $_POST['username'];
     $password = $_POST['password'];
 
-    // Ganti 'admin_cafe' dan 'admin123' dengan username dan password yang Anda inginkan
-    if ($username === 'admin_cafe' && $password === 'admin123') {
+if ($username === 'admin_cafe' && $password === 'admin123') {
         $_SESSION['admin_logged_in'] = true;
         header('Location: dashboard.html');
         exit();
